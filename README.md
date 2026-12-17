@@ -3,7 +3,7 @@
 <h1 align="center">SUNIL DEHRU</h1>
 
 <p align="center">
-  Applied AI &amp; full-stack engineer · Hyderabad, India
+  Builds applied AI: computer vision, forensics and LLM agents · Hyderabad, India
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunildehru/sunildehru/main/assets/terminal-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/sunildehru/sunildehru/main/assets/terminal-light.svg" alt="Terminal card: Sunil Dehru, applied AI and full-stack engineer, Hyderabad; projects CareerOS, Rally, ForgeProof, FaceChain, Loci" width="760"/>
+    <img src="https://raw.githubusercontent.com/sunildehru/sunildehru/main/assets/terminal-light.svg" alt="Terminal card: Sunil Dehru builds applied AI, Hyderabad. Focus: computer vision, document forensics, LLM agents. Work: ForgeProof, FaceChain, CareerOS, Loci, Rally" width="760"/>
   </picture>
 </p>
 
@@ -25,46 +25,66 @@
 
 ### About
 
-I'm Sunil, an engineer from Hyderabad. I build things people around me actually need: a planner for friends who can't agree on a Saturday, a career guide for students choosing a path, a hands-free assistant for technicians mid-repair.
+I'm Sunil. I build AI projects that have to work on messy, real input: a blurry phone photo of a passport, a face reposted with no source, a manual someone needs to search while their hands are busy.
 
-Most of these began at hackathons. I trained in ML through the AI/ML program at **IIIT Hyderabad**, and I like AI features that can show their reasoning and admit when they don't know.
+I learned ML in the iHub-Data AI/ML program at **IIIT Hyderabad**, and most of my projects started at hackathons. Right now I'm learning to contribute to open-source security tools.
 
-Outside code: anime, manhwa and Hollywood films. I speak English, Hindi and Telugu.
+Outside of code: anime, manhwa and Hollywood films. I speak English, Hindi and Telugu.
+
+<br/>
+
+### Open source
+
+| Project | What I'm doing |
+|---|---|
+| [**IntelOwl**](https://github.com/intelowlproject/IntelOwl)<br/><sub>threat-intel platform</sub> | Reported [#4244](https://github.com/intelowlproject/IntelOwl/issues/4244): the TweetFeed analyzer failed on every job because one feed value was longer than its database column. Fix in progress. |
 
 <br/>
 
 ### Hackathons
 
-<sub>4 wins · ₹87,000 in prizes · 6 hackathons since Sep 2026</sub>
+<sub>4 wins · 6 hackathons since Sep 2026</sub>
 
 | When | Event | Built | Team | Result |
 |---|---|---|---|---|
-| Dec 2026 | **PromptWars × InTheLoop**<br/><sub>Hack2skill × Google for Developers</sub> | [CareerOS](https://github.com/sunildehru/CareerOS-Merit) | Solo | 🥇 **Winner** · ₹50,000 |
+| Dec 2026 | **PromptWars × InTheLoop**<br/><sub>Hack2skill × Google for Developers</sub> | [CareerOS](https://github.com/sunildehru/CareerOS-Merit) | Solo | 🥇 **Winner** (Top 10 of 400+) · ₹50,000 prize pool |
 | Nov 2026 | **NASA Space Apps Challenge**<br/><sub>Warangal</sub> | ATLAS Earth | Ace Azael | 🥇 **1st place** |
-| Oct 2026 | **Innovantage '26** | ThreatLens | Lead · MisFits | 🥇 **1st place** · ₹17,000 |
-| Oct 2026 | **VISTERA 2026**<br/><sub>36-hour, national</sub> | ForgeCred | Lead · MisFits | |
-| Sep 2026 | **AgentX-2026**<br/><sub>24-hour, national</sub> | [JAMES](https://jamesagent.vercel.app) | Lead · Ace Azael | 🥇 **1st of 172 teams** · ₹20,000 |
+| Oct 2026 | **Innovantage '26** | [ThreatLens](https://github.com/sunildehru/ThreatLens) | Lead · MisFits | 🥇 **1st place** · ₹17,000 |
+| Oct 2026 | **VISTERA 2026**<br/><sub>36-hour, national</sub> | ForgeCred | Lead · MisFits | Final round |
+| Sep 2026 | **AgentX-2026**<br/><sub>24-hour, national</sub> | [JAMES](https://jamesagent.vercel.app) | Ace Azael | 🥇 **1st of 172 teams** · ₹20,000 |
 | Sep 2026 | **Smart India Hackathon**<br/><sub>PS 26188</sub> | [ForgeProof](https://github.com/sunildehru/ForgeProof-SIH26) | Lead · MisFits | 🎖️ Institute nominee |
 
 <br/>
 
 ### How I build
 
-**Unknown ≠ zero:** no faked certainty &nbsp;·&nbsp; **Private by default:** local-first, no telemetry &nbsp;·&nbsp; **Show the evidence:** every result comes with its reasons &nbsp;·&nbsp; **Tested:** CI on every repo
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Tests on every repo</b><br/><sub>Each project runs its tests in CI, so a change that breaks something gets caught before it lands.</sub></td>
+    <td width="50%" valign="top"><b>"Not sure" is a valid answer</b><br/><sub>Low confidence is shown as low confidence. A missing value never becomes a silent zero.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Every result shows its work</b><br/><sub>A verdict lists the signals behind it: failed checksums, noise residuals, the manual page it quoted.</sub></td>
+    <td width="50%" valign="top"><b>On your machine when possible</b><br/><sub>OCR, visual search and speech run locally. No accounts or telemetry unless a feature truly needs them.</sub></td>
+  </tr>
+</table>
 
 <br/>
 
 ### Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,solidity,bash,pytorch,opencv,sklearn,react,nextjs,tailwind,threejs,tauri,nodejs,fastapi,postgres,supabase,sqlite,redis,gcp,firebase,vercel,docker,githubactions,vitest,git,linux&theme=dark&perline=14" alt="Python, TypeScript, JavaScript, Rust, Solidity, Bash, PyTorch, OpenCV, scikit-learn, React, Next.js, Tailwind, Three.js, Tauri, Node.js, FastAPI, Postgres, Supabase, SQLite, Redis, Google Cloud, Firebase, Vercel, Docker, GitHub Actions, Vitest, Git, Linux"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,solidity,bash,pytorch,opencv,sklearn,react,nextjs,tailwind,tauri,nodejs,fastapi,postgres,supabase,sqlite,gcp,firebase,vercel,docker,githubactions,vitest,git,linux&theme=dark&perline=13" alt="Python, TypeScript, JavaScript, Rust, Solidity, Bash, PyTorch, OpenCV, scikit-learn, React, Next.js, Tailwind, Tauri, Node.js, FastAPI, Postgres, Supabase, SQLite, Google Cloud, Firebase, Vercel, Docker, GitHub Actions, Vitest, Git, Linux"/>
 </p>
 
 <br/>
 
-### Talk to me about
+### Say hi
 
-Making LLM features trustworthy · document forensics and deepfake detection · fair ranking and group recommendation · local-first apps · **internships, hackathon teams and open source** (remote or Hyderabad)
+- Working on computer vision, deepfake detection or document forensics? Happy to talk.
+- Need one more person for a hackathon team? I'm usually up for it.
+- Internships and open-source issues, remote or in Hyderabad: just email me.
+- Send me an anime recommendation. I'll actually watch it.
 
 <br/>
 
@@ -80,7 +100,7 @@ Making LLM features trustworthy · document forensics and deepfake detection · 
       <a href="https://github.com/sunildehru/CareerOS-Merit"><img src="./assets/careeros.png" alt="CareerOS: Base Camp screen" width="100%"/></a>
       <h3><a href="https://github.com/sunildehru/CareerOS-Merit">CareerOS</a></h3>
       <i>An AI career GPS for Indian students. Built solo.</i>
-      <p>A team of Gemini agents lets students <b>try a career before choosing it</b>, compare futures side by side with their parents, and follow a roadmap that reroutes itself. Scores, matches and "verified skill" badges are calculated by tested code, and every agent action waits for the student's approval.</p>
+      <p>A team of Gemini agents lets students <b>try a career before choosing it</b>, compare futures side by side with their parents, and follow a roadmap that reroutes itself. Every agent action waits for the student's approval.</p>
       <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/Gemini-161b22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"/>
       <img src="https://img.shields.io/badge/Cloud_Run-161b22?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Cloud Run"/>
@@ -144,7 +164,7 @@ Making LLM features trustworthy · document forensics and deepfake detection · 
 <br/>
 
 **CareerOS**
-- Gemini does the writing (structured output, function calling, Search grounding, PDF input, speech). Scores, job matches, dates and "verified skill" badges come from deterministic code.
+- Gemini features used: structured output, function calling, Search grounding, PDF input and speech.
 - No login required; data stays local-first. Every agent action needs the student's approval.
 - 500+ Vitest tests map each problem-statement area to live pages, API routes and tests.
 
@@ -175,15 +195,8 @@ Making LLM features trustworthy · document forensics and deepfake detection · 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunildehru/sunildehru/main/profile-3d-contrib/profile-night-green.svg"/>
-    <img src="https://raw.githubusercontent.com/sunildehru/sunildehru/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution chart"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunildehru/sunildehru/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/sunildehru/sunildehru/output/github-snake.svg" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"/>
+    <img src="./assets/activity-light.svg" alt="Contribution activity over the last year, with total contributions and streaks" width="760"/>
   </picture>
 </p>
 
